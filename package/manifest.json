@@ -1,0 +1,11 @@
+{
+  "id": "annota",
+  "alias": "annota",
+  "name": "Annota",
+  "description": "Phân tích dữ liệu định tính: nhập nguồn, tạo mã (nodes), gán mã, tìm kiếm và truy vấn. Tương tự NVivo.",
+  "version": "1.0.0",
+  "type": "embedded",
+  "hasBackend": false,
+  "hasFrontendOnly": true,
+  "icon": "BookMarked"
+}

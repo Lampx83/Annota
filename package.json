@@ -1,0 +1,29 @@
+{
+  "name": "@ai-portal/annota-app",
+  "version": "1.0.0",
+  "description": "Annota - Phân tích dữ liệu định tính (tương tự NVivo), nhúng trong AI Portal Research",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:basepath": "EMBED_BASE_PATH=/embed/annota vite build",
+    "pack": "npm run build && node scripts/pack.mjs",
+    "pack:basepath": "npm run build:basepath && node scripts/pack.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.454.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.13.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "adm-zip": "^0.5.16",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5",
+    "vite": "^5.4.10"
+  }
+}
